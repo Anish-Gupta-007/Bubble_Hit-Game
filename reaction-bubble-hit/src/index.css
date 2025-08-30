@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* @import "tailwindcss"; */
+
+/* Custom utilities */
+:root {
+  --ui-accent: 56 189 248; /* sky-400 */
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+.game-gradient {
+  background: radial-gradient(
+    1200px 600px at 50% 20%,
+    rgba(56, 189, 248, 0.1),
+    rgba(17, 24, 39, 0) 60%
+  );
+}
+
+/* Prevent text selection during gameplay */
+.noselect {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
